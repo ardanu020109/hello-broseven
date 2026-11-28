@@ -89,3 +89,10 @@ button.hb-notif-item:hover { background: rgba(60, 110, 113, 0.1); }
     font-size: 0.85rem; font-weight: 600; text-decoration: none;
 }
 .hb-notif-foot:hover { background: #f4f6f6; }
+
+/* Isian tanggal dd/mm/yyyy */
+.hb-date { position: relative; width: 100%; flex-wrap: nowrap; }
+.hb-date .form-control { min-width: 0; }
+.hb-date-picker { position: absolute; left: 0; bottom: 0; width: 100%; height: 0; padding: 0; border: 0; opacity: 0; pointer-events: none; }
+.hb-filters .hb-date { width: auto; }
+.hb-filters .hb-date .form-control { width: 9.5rem; flex: 0 0 auto; }

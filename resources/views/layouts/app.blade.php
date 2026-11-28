@@ -52,6 +52,7 @@
     <script src="{{ asset('assets/vendor/bootstrap/js/bootstrap.bundle.min.js') }}"></script>
     <script src="{{ asset('assets/js/core.js') }}"></script>
     <script src="{{ asset('assets/js/layout.js') }}"></script>
+    <script src="{{ asset('assets/js/dates.js') }}"></script>
     @stack('scripts')
 </body>
 </html>
